@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Goals Forever
+## Notes: Per-character goal tracker for WoW: Forever (pre-alpha: API probe)
+## Author: hegetomi
+## Version: 0.0.1
+## SavedVariables: GoalsForeverDB
+
+Core.lua
+Probe.lua
